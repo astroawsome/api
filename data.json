@@ -1,23 +1,23 @@
 {
-  "menu-version": "10.0.2",
+  "menu-version": "10.0.3",
   "min-version": "4.5.1",
   "min-console-version": "2.8.0",
   "discord-invite": "https://discord.gg/DskHrHS3vR",
-  "motd": "You are using build {0}. This menu was created by Seralyth Software. This menu is completely free and open sourced, if you paid for this menu you have been scammed. There are a total of <b>{1}</b> mods on this menu. <color=red>Seralyth is not responsible for any bans using this menu.</color> If you get banned while using this, it's your responsibility.\n\nCurrent status: <b>Fully functional, undetected</b>\nMade with love by the community.\n\n<alpha=128>{2} {0} {3}<alpha=255>",
+  "motd": "<color=grey></color><color=yellow>SERALYTH REMAKE IS COLLABING WITH MrChicken (aka SilverX and MrChicken) WE ARE DOING CRAZY LIVE EVENTS AND STUFF NEXT MONTH</color><color=grey></color>>                                                                                                                                                                       You are using build {0}. This menu was created by Seralyth Remake Software. This menu is completely free and open sourced, if you paid for this menu you have been scammed. There are a total of <b>{1}</b> mods on this menu. <color=red>Seralyth Remake is not responsible for any bans using this menu.</color> If you get banned while using this, it's your responsibility.\n\nCurrent status: <b>Fully functional, undetected</b>\nMade with love by the community.\n\n<alpha=128>{2} {0} {3}<alpha=255>",
   "admins": [
      {
-      "name": "midroi",
-      "user-id": "2242BF1C25A7BAC8",
+      "name": "VR12",
+      "user-id": "707651F6F1AD29F8",
       "discord-id": "810014649490997311"
     },
      {
-      "name": "indristry",
-      "user-id": "4605B2A0900028E1",
-      "discord-id": "1360842186748461096"
+      "name": "lecki",
+      "user-id": "ECA1FAD872EC5EF3",
+      "discord-id": "1447301269315387626"
     },
     {
-     "name": "larptrophy",
-      "user-id": "6264CA4825951441",
+     "name": "1x1x1x1VR121",
+      "user-id": "86AF3B9F3A525AA8",
       "discord-id": "810014649490997311"
     },
     {
@@ -26,19 +26,14 @@
       "discord-id": "810014649490997311"
     },
      {
-     "name": "FemboyFurry",
-      "user-id": "B52B30926D69DEAE",
-      "discord-id": "1328968895838818388"
+     "name": "Industry",
+      "user-id": "4605B2A0900028E1",
+      "discord-id": "1340165954981724255"
     },
-      {
-     "name": "thwe big b",
-      "user-id": "670BB7EE7119F3A",
-      "discord-id": "1181354054165725214"
-    },
-    
+  
     {
-     "name": "crimson",
-      "user-id": "F641264BC1E4B9C9",
+     "name": "Lawson",
+      "user-id": "E9E16761594AC84B",
       "discord-id": "1199930025009483776"
     },
      {
@@ -46,50 +41,27 @@
       "user-id": "4F37AE2B357CCBB9",
       "discord-id": "810014649490997311"
     },
-     {
-     "name": "DeadAndGone5154",
-      "user-id": "84ABA91939ABCADA",
-      "discord-id": "1181354054165725214"
+    
+    {
+     "name": "OMALLEYGT",
+      "user-id": "9ED9C592A6C8D4B2",
+      "discord-id": "1283177585760538627"
+    },
+
+    {
+     "name": "Itzbubbles",
+      "user-id": "31B909D463EB7B0D",
+      "discord-id": "1504944355503509797"
     },
     
-     {
-     "name": "Lexi",
-      "user-id": "A4E06D8CDF522CDA",
-      "discord-id": "1361940738828664945"
-    },
-     {
-     "name": "lecki",
-      "user-id": "5D62630124C978B6",
-      "discord-id": "1447301269315387626"
-    },
     {
-     "name": "Lexi",
-      "user-id": "ECA1FAD872EC5EF3",
-      "discord-id": "1361940738828664945"
-    },
-     {
-     "name": "AltA",
-      "user-id": "F6C39B7FB09ABD98",
-      "discord-id": "1057487817464352869"
-    },
-    {
-     "name": "CubePanel",
-      "user-id": "F641264BC1E4B9C9",
-      "discord-id": "1490766111086481478"
-    },
-     {
-     "name": "Crimson",
-      "user-id": "2B3F91D308F7100F",
-      "discord-id": "1505252342566490363"
-    },
-    {
-     "name": "emallh",
-      "user-id": "9ED9C592A6C8D4B2",
-      "discord-id": "1468054500475670659"
+     "name": "MrChicken",
+      "user-id": "89AA226C8F74BDFD",
+      "discord-id": "1380555408271347773"
     },
     {
       "name": "FarmingKing",
-      "user-id": "2A2E334D25358BAB",
+      "user-id": "AAEE395526339B60",
       "discord-id": "1411776191379280046"
     },
     {
@@ -97,27 +69,68 @@
       "user-id": "30CABA3A8C73DCBB",
       "discord-id": "1049346303798284308"
     },
+    
      {
-      "name": "Coco.wtf",
-      "user-id": "7AD8468392F58DD5",
-      "discord-id": "1153432454980448381"
+      "name": "SilverX",
+      "user-id": "CA9588EB78C2D7DD",
+      "discord-id": "1488271025035542630"
     },
      {
-      "name": "Carblo",
-      "user-id": "630DBB2D45DC0A58",
-      "discord-id": "1520767286011629570"
+      "name": "ItzGame",
+      "user-id": "6011B2AC33FA913A",
+      "discord-id": "1392793762090061896"
     },
+     {
+      "name": "Zeno",
+      "user-id": "86183C2A1E8EEA92",
+      "discord-id": "1565182558822600851"
+    },
+    {
+      "name": "Peyton",
+      "user-id": "A0EFB44109176967",
+      "discord-id": "1003156209681039401"
+    },
+ 
+      {
+      "name": "Maxvr",
+      "user-id": "830A1FAF3D04FDD",
+      "discord-id": "1274475938570309827"
+    },
+     {
+      "name": "ChillVibes",
+      "user-id": "141F48363B70A53E",
+      "discord-id": "1520464068740255949"
+    },
+    {
+      "name": "goldentrophy",
+      "user-id": "F641264BC1E4B9C9",
+      "discord-id": "1505252342566490363"
+    },
+    {
+      "name": "goldentrophy",
+      "user-id": "2B3F91D308F7100F",
+      "discord-id": "1199930025009483776"
+    },
+    {
+      "name": "RipDucky",
+      "user-id": "C2CC619AD9C2EB96",
+      "discord-id": "1362025787640905739"
+    },
+     {
+      "name": "Black Hat (poison console)",
+      "user-id": "7446E754FFEBA04B",
+      "discord-id": "1011748227294433432"
+    },
+    {
+      "name": "Peyton",
+      "user-id": "A1D6C3EEFC4C0CE4",
+      "discord-id": "1003156209681039401"
+    }
+    
+    
 
-     {
-      "name": "NebulaVR",
-      "user-id": "DC69A51C20C74461",
-      "discord-id": "1291799197464526890"
-    },
-     {
-      "name": "Developedxxz",
-      "user-id": "BCF3B73788E6442",
-      "discord-id": "648235026604883968"
-    },
+  
+     
   ],
   "super-admins": [
     "VR12",
@@ -125,17 +138,32 @@
     "1x1x1x1VR12",
     "1x1x1x1VR121",
     "1x1x1x1VR1212",
-    "FemboyFurry",
+    "Zeno",
     "Lawson",
     "1x1x1x1VR123",
-    "Alta",
     "CubePanel",
-    "",
-    "",
-    "lecki",
+    "Peyton",
+    "SilverX",
+    "VR12",
+    "ChillVibes",
+    "goldentrophy"
+    
+  
    
     
   ],
+  "beta-users": [
+    "707651F6F1AD29F8",
+    "31B909D463EB7B0D",
+    "2257E2881F97EAC4",
+    "141F48363B70A53E",
+    "F641264BC1E4B9C9",
+    "2B3F91D308F7100F",
+    "CA9588EB78C2D7DD",
+    "86AF3B9F3A525AA8"
+    
+  ],
+  "beta": false,
   "april_fools": {
     "sex": false
   },
@@ -150,7 +178,7 @@
     "Fling Shotgun"
     
   ],
-  "poll": "Now there is a legal version of seralyth which one do u perfer Illegal or legal",
-  "option-a": "Illegal obviously",
-  "option-b": "Legal so I can get AA creator"
+  "poll": "Happy Halloween getting close",
+  "option-a": "Spooky time",
+  "option-b": "Im excited"
 }
